@@ -1,0 +1,89 @@
+body {
+  background: #f5f5f5;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* ===== GRID DE PRODUTOS ===== */
+.loja {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* ===== CARD DO PRODUTO ===== */
+.prod {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.prod:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== IMAGEM ===== */
+.prod img {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.prod:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== NOME DO PRODUTO ===== */
+.prod p {
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+  margin: 15px 0 10px;
+}
+
+/* ===== BOTÃO ===== */
+button {
+  background: linear-gradient(135deg, #ff5722, #ff3d00);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(255, 87, 34, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff784e, #ff5722);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 87, 34, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(255, 87, 34, 0.3);
+}
+
+/* ===== MAPA ===== */
+#map {
+  height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
